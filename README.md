@@ -7,16 +7,16 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
+- [gtm-agent](https://github.com/nicolas-found42/gtm-agent) — fieldwork, an offline go-to-market agent prototype. Live demo: https://nicolas-found42.github.io/gtm-agent/
+- [gtm-agent-demo](https://github.com/nicolas-found42/gtm-agent-demo) — try the offline GTM flight desk in your browser with fictional accounts
 - [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
 - [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
-- [resolve-cutroom](https://github.com/nicolas-found42/resolve-cutroom) — offline AI B-roll and motion selects, shot-matched SDR LUTs and a native finishing effect for DaVinci Resolve.
-- [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
-- [3d-agent-studio](https://github.com/nicolas-found42/3d-agent-studio) — turn prompts and reference files into editable Blender scenes, animated videos, and review boards through a local CLI or MCP client.
 <!-- RECENT:END -->
 
 ### most starred
 <!-- STARRED:START -->
-- [street-legal](https://github.com/nicolas-found42/street-legal) (2★) — street Legal Racing: Redline reference and reverse-engineering work
+- [street-legal](https://github.com/nicolas-found42/street-legal) (3★) — street Legal Racing: Redline reference and reverse-engineering work
 - [founder-research-swarms](https://github.com/nicolas-found42/founder-research-swarms) (1★) — deep-research swarms for the founder journey: one question in, one markdown file out. Eight paste-ready questions, one prompt, a cron script.
 - [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer) (1★)
 - [refgarden](https://github.com/nicolas-found42/refgarden) (1★) — a spatial reference explorer for creators. Local Jev query choices, metadata highlights and source-linked collections.
