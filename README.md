@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [website-redesign](https://github.com/nicolas-found42/website-redesign)
 - [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
 - [engine](https://github.com/nicolas-found42/engine) — interactive Three.js engine dynamometer with 13 procedurally modelled engines — live demo: https://nicolas-found42.github.io/engine/ — docs: https://nicolas-found42.github.io/engine/docs/
 - [decompdecomp](https://github.com/nicolas-found42/decompdecomp) — a desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte.
 - [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
-- [gtm-agent](https://github.com/nicolas-found42/gtm-agent) — fieldwork, an offline go-to-market agent prototype. Live demo: https://nicolas-found42.github.io/gtm-agent/
 <!-- RECENT:END -->
 
 ### most starred
