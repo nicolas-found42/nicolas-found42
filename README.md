@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
+- [engine](https://github.com/nicolas-found42/engine) — interactive Three.js engine dynamometer with 13 procedurally modelled engines — live demo: https://nicolas-found42.github.io/engine/ — docs: https://nicolas-found42.github.io/engine/docs/
+- [decompdecomp](https://github.com/nicolas-found42/decompdecomp) — a desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte.
+- [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
 - [gtm-agent](https://github.com/nicolas-found42/gtm-agent) — fieldwork, an offline go-to-market agent prototype. Live demo: https://nicolas-found42.github.io/gtm-agent/
-- [gtm-agent-demo](https://github.com/nicolas-found42/gtm-agent-demo) — try the offline GTM flight desk in your browser with fictional accounts
-- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
 ### most starred
