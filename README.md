@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [website-redesign](https://github.com/nicolas-found42/website-redesign)
-- [rx7-drift](https://github.com/nicolas-found42/rx7-drift)
-- [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
+- [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
 - [Fieldwork](https://github.com/nicolas-found42/Fieldwork) — fieldwork is an offline workspace for drafting and reviewing work with local records.
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
+- [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
+- [rx7-drift](https://github.com/nicolas-found42/rx7-drift)
 <!-- RECENT:END -->
 
 ### most starred
