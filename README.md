@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [website-redesign](https://github.com/nicolas-found42/website-redesign)
+- [rx7-drift](https://github.com/nicolas-found42/rx7-drift)
 - [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
-- [engine](https://github.com/nicolas-found42/engine) — interactive Three.js engine dynamometer with 13 procedurally modelled engines — live demo: https://nicolas-found42.github.io/engine/ — docs: https://nicolas-found42.github.io/engine/docs/
-- [decompdecomp](https://github.com/nicolas-found42/decompdecomp) — a desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte.
-- [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
+- [Fieldwork](https://github.com/nicolas-found42/Fieldwork) — fieldwork is an offline workspace for drafting and reviewing work with local records.
+- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
 ### most starred
