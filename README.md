@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
-- [website-redesign](https://github.com/nicolas-found42/website-redesign)
 - [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
-- [Fieldwork](https://github.com/nicolas-found42/Fieldwork) — fieldwork is an offline workspace for drafting and reviewing work with local records.
-- [deslopify-me](https://github.com/nicolas-found42/deslopify-me)
-- [rx7-drift](https://github.com/nicolas-found42/rx7-drift)
+- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
+- [website-redesign](https://github.com/nicolas-found42/website-redesign)
+- [carmodels](https://github.com/nicolas-found42/carmodels) — 1,435 recovered cars from six racing games (Ford Racing 2, Gran Turismo 1/4, Redline, Midnight Club 3: Remix, MC: Los Angeles) with offline three.js viewers, an editable dealership edition, and self-checking disc-to-GLB verifiers | Live showroom: https://nicolas-found42.github.io/carmodels/
+- [assembly-agent](https://github.com/nicolas-found42/assembly-agent) — amber CRT chat agent — WAT→WASM engine, OpenRouter free models, keyless web_search fan-out. Live: https://nicolas-found42.github.io/assembly-agent/
 <!-- RECENT:END -->
 
 ### most starred
