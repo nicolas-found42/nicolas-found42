@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
+- [skeleton-maker](https://github.com/nicolas-found42/skeleton-maker)
 - [space-mine](https://github.com/nicolas-found42/space-mine)
 - [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
 - [website-redesign](https://github.com/nicolas-found42/website-redesign)
-- [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
 ### most starred
