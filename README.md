@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
+- [chief-of-staff-demo](https://github.com/nicolas-found42/chief-of-staff-demo)
 - [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
-- [skeleton-maker](https://github.com/nicolas-found42/skeleton-maker)
-- [space-mine](https://github.com/nicolas-found42/space-mine)
-- [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
-- [website-redesign](https://github.com/nicolas-found42/website-redesign)
+- [Fieldwork](https://github.com/nicolas-found42/Fieldwork) — fieldwork is an offline workspace for drafting and reviewing work with local records.
+- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
 <!-- RECENT:END -->
 
 ### most starred
