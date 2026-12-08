@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
 - [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
 - [space-mine](https://github.com/nicolas-found42/space-mine)
 - [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
 - [skeleton-maker](https://github.com/nicolas-found42/skeleton-maker)
-- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
 <!-- RECENT:END -->
 
 ### most starred
