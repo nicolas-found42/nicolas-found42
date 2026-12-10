@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
-- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
-- [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
 - [space-mine](https://github.com/nicolas-found42/space-mine)
-- [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
+- [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
+- [photo-splat-studio](https://github.com/nicolas-found42/photo-splat-studio) — turn photos and videos into Gaussian splats locally on Apple Silicon and Windows. Standalone app and Blender sidebar.
+- [assembly-agent](https://github.com/nicolas-found42/assembly-agent) — amber CRT chat agent — WAT→WASM engine, OpenRouter free models, keyless web_search fan-out. Live: https://nicolas-found42.github.io/assembly-agent/
 <!-- RECENT:END -->
 
 ### most starred
