@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
+- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
+- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
 - [space-mine](https://github.com/nicolas-found42/space-mine)
 - [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
-- [photo-splat-studio](https://github.com/nicolas-found42/photo-splat-studio) — turn photos and videos into Gaussian splats locally on Apple Silicon and Windows. Standalone app and Blender sidebar.
-- [assembly-agent](https://github.com/nicolas-found42/assembly-agent) — amber CRT chat agent — WAT→WASM engine, OpenRouter free models, keyless web_search fan-out. Live: https://nicolas-found42.github.io/assembly-agent/
 <!-- RECENT:END -->
 
 ### most starred
