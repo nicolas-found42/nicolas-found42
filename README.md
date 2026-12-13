@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [space-mine](https://github.com/nicolas-found42/space-mine)
+- [neuro-arena](https://github.com/nicolas-found42/neuro-arena) — zero-dependency NEAT neuroevolution learns to play Asteroids in the browser — 21 sensors, novelty + entropy shaping, 10000x speed slider
 - [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
 - [carmodels](https://github.com/nicolas-found42/carmodels) — 1,435 recovered cars from six racing games (Ford Racing 2, Gran Turismo 1/4, Redline, Midnight Club 3: Remix, MC: Los Angeles) with offline three.js viewers, an editable dealership edition, and self-checking disc-to-GLB verifiers | Live showroom: https://nicolas-found42.github.io/carmodels/
 - [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
-- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
-- [space-mine](https://github.com/nicolas-found42/space-mine)
 <!-- RECENT:END -->
 
 ### most starred
