@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [chief-of-staff-demo](https://github.com/nicolas-found42/chief-of-staff-demo)
+- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
+- [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
 - [space-mine](https://github.com/nicolas-found42/space-mine)
 - [neuro-arena](https://github.com/nicolas-found42/neuro-arena) — zero-dependency NEAT neuroevolution learns to play Asteroids in the browser — 21 sensors, novelty + entropy shaping, 10000x speed slider
-- [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
-- [carmodels](https://github.com/nicolas-found42/carmodels) — 1,435 recovered cars from six racing games (Ford Racing 2, Gran Turismo 1/4, Redline, Midnight Club 3: Remix, MC: Los Angeles) with offline three.js viewers, an editable dealership edition, and self-checking disc-to-GLB verifiers | Live showroom: https://nicolas-found42.github.io/carmodels/
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
 ### most starred
