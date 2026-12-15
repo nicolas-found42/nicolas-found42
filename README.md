@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
-- [chief-of-staff-demo](https://github.com/nicolas-found42/chief-of-staff-demo)
-- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
+- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
+- [loop-my-prompt](https://github.com/nicolas-found42/loop-my-prompt) — a macOS app for rewriting prompts with Ollama Cloud and reviewing them with TypeSafe Jev. Built in Rust.
 - [frankenrace](https://github.com/nicolas-found42/frankenrace) — a whole race weekend in one offline HTML file, powered by 30 languages.
-- [space-mine](https://github.com/nicolas-found42/space-mine)
-- [neuro-arena](https://github.com/nicolas-found42/neuro-arena) — zero-dependency NEAT neuroevolution learns to play Asteroids in the browser — 21 sensors, novelty + entropy shaping, 10000x speed slider
+- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
+- [chief-of-staff-demo](https://github.com/nicolas-found42/chief-of-staff-demo)
 <!-- RECENT:END -->
 
 ### most starred
