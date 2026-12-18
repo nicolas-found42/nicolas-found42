@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [vigil](https://github.com/nicolas-found42/vigil) — vIGIL — a ten-wave tower defense
 - [space-mine](https://github.com/nicolas-found42/space-mine)
-- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
 - [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D rally game in a single HTML file
+- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
 - [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
 ### most starred
