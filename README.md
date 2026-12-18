@@ -8,9 +8,9 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [space-mine](https://github.com/nicolas-found42/space-mine)
+- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
 - [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D rally game in a single HTML file
 - [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
-- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
 - [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
