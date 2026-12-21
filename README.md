@@ -9,9 +9,9 @@ right now i'm mostly doing three things:
 <!-- RECENT:START -->
 - [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D street racing game for Apple Silicon Macs
 - [space-mine](https://github.com/nicolas-found42/space-mine)
+- [chief-of-staff-demo](https://github.com/nicolas-found42/chief-of-staff-demo)
+- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
 - [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
-- [vigil](https://github.com/nicolas-found42/vigil) — vIGIL — a ten-wave tower defense
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
 <!-- RECENT:END -->
 
 ### most starred
