@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D street racing game for Apple Silicon Macs
+- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
+- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
 - [space-mine](https://github.com/nicolas-found42/space-mine)
 - [chief-of-staff-demo](https://github.com/nicolas-found42/chief-of-staff-demo)
-- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
-- [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
 <!-- RECENT:END -->
 
 ### most starred
