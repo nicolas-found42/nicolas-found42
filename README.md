@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [keydeck](https://github.com/nicolas-found42/keydeck) — native macOS menu bar app for managing AI provider API keys and usage limits.
 - [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D street racing game for Apple Silicon Macs
+- [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
+- [prompt-enhancer](https://github.com/nicolas-found42/prompt-enhancer)
 - [lesson-studio](https://github.com/nicolas-found42/lesson-studio) — a lesson creation pipeline that incudes ideation, content, slides generation, Video creation and publish.
-- [skeleton-maker](https://github.com/nicolas-found42/skeleton-maker)
-- [space-mine](https://github.com/nicolas-found42/space-mine)
-- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
 <!-- RECENT:END -->
 
 ### most starred
