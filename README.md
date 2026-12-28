@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
+- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
+- [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
 - [society](https://github.com/nicolas-found42/society) — deterministic living-village simulation in rust
 - [skeleton-maker](https://github.com/nicolas-found42/skeleton-maker)
-- [knowledge-garden](https://github.com/nicolas-found42/knowledge-garden) — knowledge Garden
-- [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D street racing game for Apple Silicon Macs
-- [keydeck](https://github.com/nicolas-found42/keydeck) — native macOS menu bar app for managing AI provider API keys and usage limits.
 <!-- RECENT:END -->
 
 ### most starred
