@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
+- [buckets-hq](https://github.com/nicolas-found42/buckets-hq) — buckets HQ — a local-first NBA editorial studio for Mac
 - [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
+- [pirates-life](https://github.com/nicolas-found42/pirates-life)
+- [space-mine](https://github.com/nicolas-found42/space-mine)
 - [tower-defense](https://github.com/nicolas-found42/tower-defense)
-- [streetball-revival](https://github.com/nicolas-found42/streetball-revival) — complete NBA Street Vol. 2 Rust Remake
-- [world-borders](https://github.com/nicolas-found42/world-borders) — visual globe and timeline for historical borders
-- [chief-of-rust](https://github.com/nicolas-found42/chief-of-rust) — rust port of the Found42 chief-of-staff-demo app
 <!-- RECENT:END -->
 
 ### most starred
