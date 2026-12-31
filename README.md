@@ -8,10 +8,10 @@ right now i'm mostly doing three things:
 ### recently pushed
 <!-- RECENT:START -->
 - [buckets-hq](https://github.com/nicolas-found42/buckets-hq) — buckets HQ — a local-first NBA editorial studio for Mac
+- [gloamvault](https://github.com/nicolas-found42/gloamvault) — gloamvault — a Keeper, a lantern, and a descent beneath the Last Hearth.
 - [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
+- [mountaincutter-releases](https://github.com/nicolas-found42/mountaincutter-releases) — mountain Cutter AI for Mac • Downloadable app releases and signed updates
 - [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D street racing game for Apple Silicon Macs
-- [tower-defense](https://github.com/nicolas-found42/tower-defense)
-- [space-mine](https://github.com/nicolas-found42/space-mine)
 <!-- RECENT:END -->
 
 ### most starred
