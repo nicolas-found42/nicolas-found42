@@ -7,11 +7,11 @@ right now i'm mostly doing three things:
 
 ### recently pushed
 <!-- RECENT:START -->
-- [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
 - [buckets-hq](https://github.com/nicolas-found42/buckets-hq) — buckets HQ — a local-first NBA editorial studio for Mac
+- [cpp-drift](https://github.com/nicolas-found42/cpp-drift) — six native RX-7 drifting games with an offline macOS game hub.
+- [2-5-racer](https://github.com/nicolas-found42/2-5-racer) — 2.5D street racing game for Apple Silicon Macs
 - [tower-defense](https://github.com/nicolas-found42/tower-defense)
 - [space-mine](https://github.com/nicolas-found42/space-mine)
-- [pirates-life](https://github.com/nicolas-found42/pirates-life)
 <!-- RECENT:END -->
 
 ### most starred
